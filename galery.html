@@ -1,0 +1,110 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+
+    <header class="">
+ <h1>PORTOFOLIO</h1>
+ <br>
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skill.html">Skill</a></li>
+      <li><a href="galery.html">Galery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <br>
+  <br>
+</header>      
+   <br>
+    <p class="paragraf2">Galery</p>
+    <br>
+<section class="slider-container">
+      <div class="slider-image">
+        <div class="slider-img">
+          <img src="img/self-mom.jpg" alt="1" />
+          <h2>SAYA</h2>
+          <div class="details">
+            <h3>ME</h3>
+            <p>MY SELF AND MAMA</p>
+          </div>
+        </div>
+
+        <div class="slider-img">
+          <img src="img/project-foto-1.png" alt="2" />
+          <h2>Poster</h2>
+          <div class="details">
+            <h3>POSTER</h3>
+            <p>POSTER PENERAPAN K3LH</p>
+          </div>
+        </div>
+
+        <div class="slider-img">
+          <img src="img/project-foto-2.png" alt="3" />
+          <h2>halaman_web </h2>
+          <div class="details">
+            <h3>WEB PPDB</h3>
+            <p>HALAMAN WEBSITE PPDB (HTML) </p>
+          </div>
+        </div>
+
+        <div class="slider-img">
+          <img src="img/photography1.jpg" alt="4" />
+          <h2>photography</h2>
+          <div class="details">
+            <h3>photography</h3>
+            <p>MENGABADIKAN MOMEN</p>
+          </div>
+        </div>
+
+        <div class="slider-img">
+          <img src="img/project-foto-4.jpg" alt="5" />
+          <h2>ppt</h2>
+          <div class="details">
+            <h3>PPT</h3>
+            <p>PRESENTASI TENTAG EKSKUL PASKIBRA</p>
+          </div>
+        </div>
+
+        <div class="slider-img">
+          <img src="img/photography.jpg" alt="6" />
+          <h2>photography</h2>
+          <div class="details">
+            <h3>photography</h3>
+            <p>MEMPERINDAH FOTO DENGAN MENAMBAHKAN WARNA</p>
+          </div>
+        </div>
+
+        <div class="slider-img">
+          <img src="img/makalah.png" alt="7" />
+          <h2>Makalah</h2>
+          <div class="details">
+            <h3>Makalah</h3>
+            <p>BIOGRAFI SUNAN AMPEL</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        $(".slider-img").on("click", function () {
+          $(".slider-img").not(this).removeClass("active");
+          $(this).toggleClass("active");
+        });
+      });
+    </script>
+
+    <footer>
+    <p>&copy; 2025 Website Alvi. X PPLG 1</p>
+  </footer>
+    </body>
+    </html>
